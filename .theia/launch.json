@@ -1,0 +1,65 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "gpio_toggle_output_hiz",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "gpio_toggle_output_hiz",
+                "resourceId": "/gpio_toggle_output_hiz"
+            },
+            "connections": [
+                {
+                    "name": "Texas Instruments XDS110 USB Debug Probe",
+                    "cores": [
+                        {
+                            "name": "CORTEX_M0P",
+                            "debuggerSettings": {
+                                "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "change_voltage",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "change_voltage",
+                "resourceId": "/change_voltage"
+            },
+            "connections": [
+                {
+                    "name": "Texas Instruments XDS110 USB Debug Probe",
+                    "cores": [
+                        {
+                            "name": "CORTEX_M0P",
+                            "debuggerSettings": {
+                                "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues>\n\n  <property id=\"FlashFiles\">\n    <curValue></curValue>\n  </property>\n\n</PropertyValues>\n"
+                            },
+                            "sourceMappings": [
+                                {
+                                    "module": "D:\\New folder\\change_voltage\\Debug\\change_voltage.out",
+                                    "compilationDir": "E:\\cvs\\jenkins\\workspace\\BuildAndValidate\\llvm_cgt\\build\\Release\\llvm-libs-ARM_LLVM\\builtins\\armv6m-ti-none-eabi\\..\\..\\..\\..\\..\\llvm-project\\compiler-rt\\lib\\builtins\\arm",
+                                    "sourceDir": "D:\\New folder\\change_voltage\\sdk\\services\\sm_sys_voltage"
+                                },
+                                {
+                                    "module": "D:\\New folder\\change_voltage\\Debug\\change_voltage.out",
+                                    "compilationDir": "E:\\cvs\\jenkins\\workspace\\BuildAndValidate\\llvm_cgt\\build\\Release\\llvm-libs-ARM_LLVM\\builtins\\armv6m-ti-none-eabi\\..\\..\\..\\..\\..\\llvm-project\\compiler-rt\\lib\\builtins\\arm",
+                                    "sourceDir": "D:\\New folder\\change_voltage\\sdk\\services\\sm_sys_voltage"
+                                }
+                            ],
+                            "sourceDirs": [
+                                "D:\\New folder\\change_voltage\\sdk\\services\\sm_sys_voltage",
+                                "D:\\New folder\\change_voltage\\sdk\\services\\sm_sys_voltage"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
